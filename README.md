@@ -1,8 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header.svg" width="100%" alt="R.a.mohan, AI and full-stack engineer, Nepal" />
-</picture>
+# R.a.mohan
+
+AI and full-stack engineer, Nepal
 
 I build LLM applications end to end: retrieval, agents, evaluation and fine-tuning, plus the backend, web and mobile apps around them.
 
@@ -16,7 +14,7 @@ Some things I've worked on:
 
 ## Tools
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,go,rust,nodejs,fastapi,django,nextjs,react,flutter,mongodb,postgres,redis,docker,nginx&theme=dark" /><img src="https://skillicons.dev/icons?i=ts,py,go,rust,nodejs,fastapi,django,nextjs,react,flutter,mongodb,postgres,redis,docker,nginx&theme=light" width="100%" alt="TypeScript, Python, Go, Rust, Node.js, FastAPI, Django, Next.js, React, Flutter, MongoDB, PostgreSQL, Redis, Docker and Nginx" /></picture>
+<img src="https://skillicons.dev/icons?i=ts,py,go,rust,nodejs,fastapi,django,nextjs,react,flutter,mongodb,postgres,redis,docker,nginx&theme=dark" width="100%" alt="TypeScript, Python, Go, Rust, Node.js, FastAPI, Django, Next.js, React, Flutter, MongoDB, PostgreSQL, Redis, Docker and Nginx" />
 
 ## Activity
 
