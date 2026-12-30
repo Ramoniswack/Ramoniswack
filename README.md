@@ -31,16 +31,8 @@ Some things I've worked on:
 <img src="https://github-readme-streak-stats-salesp07.vercel.app/?user=Ramoniswack&theme=tokyonight&hide_border=true&border_radius=10&card_width=846" width="100%" alt="Total contributions, current streak and longest streak" />
 <img src="https://raw.githubusercontent.com/Ramoniswack/Ramoniswack/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 
-</div>
-
-### Insights
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ramoniswack&theme=tokyonight" width="49%" alt="Top languages by repository" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ramoniswack&theme=tokyonight" width="49%" alt="Top languages by commit" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ramoniswack&theme=tokyonight" width="49%" alt="GitHub statistics" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ramoniswack&theme=tokyonight&utcOffset=5.75" width="49%" alt="Commits by hour of day" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ramoniswack&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=6&hide=html,css,batchfile" width="45%" alt="Most used languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ramoniswack&theme=tokyonight" width="42%" alt="GitHub statistics" />
 
 *always switching between guitar and keyboard, finding rhythm in both*
 
